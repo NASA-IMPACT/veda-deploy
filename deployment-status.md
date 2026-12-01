@@ -59,7 +59,7 @@ If a component or environment is not listed, it has not yet been deployed throug
 |-----------|---------|---------------|
 | AUTH |  |  |
 | BACKEND | [v15.6.6](https://github.com/NASA-IMPACT/veda-backend/tree/v15.6.6) | 2026-11-18 15:51:47 |
-| FEATURES_API | [v6.0.0](https://github.com/NASA-IMPACT/veda-features-api-cdk/tree/v6.0.0) | 2026-09-29 21:34:36 |
+| FEATURES_API | [v6.0.1](https://github.com/NASA-IMPACT/veda-features-api-cdk/tree/v6.0.1) | 2026-12-01 20:48:34 |
 | ROUTES |  |  |
 | SM2A | [v0.24.0](https://github.com/NASA-IMPACT/veda-sm2a/tree/v0.24.0) | 2026-11-18 15:51:47 |
 | MONITORING |  |  |
