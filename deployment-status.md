@@ -63,7 +63,7 @@ If a component or environment is not listed, it has not yet been deployed throug
 | ROUTES |  |  |
 | SM2A | [v0.24.0](https://github.com/NASA-IMPACT/veda-sm2a/tree/v0.24.0) | 2026-11-18 15:51:47 |
 | MONITORING |  |  |
-| TITILER_MULTIDIM | [v0.11.0](https://github.com/developmentseed/titiler-multidim/tree/v0.11.0) | 2026-10-20 23:00:28 |
+| TITILER_MULTIDIM | [v0.11.1](https://github.com/developmentseed/titiler-multidim/tree/v0.11.1) | 2026-12-01 21:56:08 |
 | S3_DR |  |  |
 | TITILER_CMR |  |  |
 
