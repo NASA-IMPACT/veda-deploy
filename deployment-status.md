@@ -152,7 +152,7 @@ If a component or environment is not listed, it has not yet been deployed throug
 | BACKEND | [issue-589/stac-browser-deployment-verison-change](https://github.com/NASA-IMPACT/veda-backend/tree/issue-589/stac-browser-deployment-verison-change) | 2026-11-16 18:22:34 |
 | FEATURES_API | [feat/saved-catalog](https://github.com/NASA-IMPACT/veda-features-api-cdk/tree/feat/saved-catalog) | 2026-12-02 21:40:15 |
 | ROUTES |  |  |
-| SM2A | [update/ingest-vector-logging](https://github.com/NASA-IMPACT/veda-sm2a/tree/update/ingest-vector-logging) | 2026-10-20 13:25:58 |
+| SM2A | [feat/refresh-catalog-after-ingest](https://github.com/NASA-IMPACT/veda-sm2a/tree/feat/refresh-catalog-after-ingest) | 2026-12-02 21:44:19 |
 | MONITORING |  |  |
 | TITILER_MULTIDIM |  |  |
 | S3_DR |  |  |
