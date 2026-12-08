@@ -123,9 +123,9 @@ If a component or environment is not listed, it has not yet been deployed throug
 | Component | Git Ref | Updated (UTC) |
 |-----------|---------|---------------|
 | AUTH |  |  |
-| BACKEND | [1e27956e4f761dce5f34a749c902dd4710ac7b58](https://github.com/NASA-IMPACT/veda-backend/tree/1e27956e4f761dce5f34a749c902dd4710ac7b58) | 2026-12-08 01:23:51 |
+| BACKEND | [1e27956e4f761dce5f34a749c902dd4710ac7b58](https://github.com/NASA-IMPACT/veda-backend/tree/1e27956e4f761dce5f34a749c902dd4710ac7b58) | 2026-12-08 22:47:35 |
 | FEATURES_API |  |  |
-| ROUTES | [1022667e3722787b85e30ae833e2fe80cc3713cf](https://github.com/NASA-IMPACT/veda-routes/tree/1022667e3722787b85e30ae833e2fe80cc3713cf) | 2026-12-08 01:23:51 |
+| ROUTES | [365da5c08f91a2902531ec0f7a7b83574df1a867](https://github.com/NASA-IMPACT/veda-routes/tree/365da5c08f91a2902531ec0f7a7b83574df1a867) | 2026-12-08 22:47:35 |
 | SM2A |  |  |
 | MONITORING | [v0.3.0](https://github.com/NASA-IMPACT/veda-monitoring/tree/v0.3.0) | 2025-09-08 18:07:44 |
 | TITILER_MULTIDIM |  |  |
