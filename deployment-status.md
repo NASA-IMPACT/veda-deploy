@@ -130,7 +130,7 @@ If a component or environment is not listed, it has not yet been deployed throug
 | MONITORING | [v0.3.0](https://github.com/NASA-IMPACT/veda-monitoring/tree/v0.3.0) | 2025-09-08 18:07:44 |
 | TITILER_MULTIDIM |  |  |
 | S3_DR |  |  |
-| TITILER_CMR | [v1.1.8](https://github.com/developmentseed/titiler-cmr/tree/v1.1.8) | 2026-12-02 19:24:57 |
+| TITILER_CMR | [v1.1.9](https://github.com/developmentseed/titiler-cmr/tree/v1.1.9) | 2026-12-10 20:05:20 |
 
 ## smce-staging
 | Component | Git Ref | Updated (UTC) |
