@@ -110,9 +110,9 @@ If a component or environment is not listed, it has not yet been deployed throug
 | Component | Git Ref | Updated (UTC) |
 |-----------|---------|---------------|
 | AUTH |  |  |
-| BACKEND | [v15.6.2](https://github.com/NASA-IMPACT/veda-backend/tree/v15.6.2) | 2026-12-11 02:01:33 |
+| BACKEND | [v15.6.2](https://github.com/NASA-IMPACT/veda-backend/tree/v15.6.2) | 2026-12-11 02:33:31 |
 | FEATURES_API | [v5.0.3](https://github.com/NASA-IMPACT/veda-features-api-cdk/tree/v5.0.3) | 2026-06-16 17:34:37 |
-| ROUTES | [v2.1.0](https://github.com/NASA-IMPACT/veda-routes/tree/v2.1.0) | 2026-12-11 02:01:33 |
+| ROUTES | [v2.1.0](https://github.com/NASA-IMPACT/veda-routes/tree/v2.1.0) | 2026-12-11 02:33:31 |
 | SM2A | [fix/perms-workaround-airflow-commands](https://github.com/NASA-IMPACT/veda-sm2a/tree/fix/perms-workaround-airflow-commands) | 2026-11-12 21:53:52 |
 | MONITORING | [v0.3.2](https://github.com/NASA-IMPACT/veda-monitoring/tree/v0.3.2) | 2026-03-30 17:13:40 |
 | TITILER_MULTIDIM |  |  |
