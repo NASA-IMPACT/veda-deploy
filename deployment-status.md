@@ -117,7 +117,7 @@ If a component or environment is not listed, it has not yet been deployed throug
 | MONITORING | [v0.3.2](https://github.com/NASA-IMPACT/veda-monitoring/tree/v0.3.2) | 2026-03-30 17:13:40 |
 | TITILER_MULTIDIM |  |  |
 | S3_DR |  |  |
-| TITILER_CMR | [v1.1.8](https://github.com/developmentseed/titiler-cmr/tree/v1.1.8) | 2026-12-03 15:42:56 |
+| TITILER_CMR | [v1.1.9](https://github.com/developmentseed/titiler-cmr/tree/v1.1.9) | 2026-12-11 05:44:56 |
 
 ## mcp-test
 | Component | Git Ref | Updated (UTC) |
