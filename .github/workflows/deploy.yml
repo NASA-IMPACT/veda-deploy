@@ -82,7 +82,7 @@ jobs:
       - name: Checkout veda-backend submodule
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+          repository: "team-odsi/${{ env.DIRECTORY }}"
           path: ${{ env.DIRECTORY }}
           ref: ${{ vars.VEDA_BACKEND_GIT_REF || 'main'}}
 
@@ -148,7 +148,7 @@ jobs:
       - name: Checkout veda-data-airflow submodule
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+          repository: "team-odsi/${{ env.DIRECTORY }}"
           path: ${{ env.DIRECTORY }}
           ref: ${{ vars.VEDA_SM2A_DATA_AIRFLOW_GIT_REF || 'main'}}
 
@@ -198,7 +198,7 @@ jobs:
       - name: Checkout veda-features-api submodule
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+          repository: "team-odsi/${{ env.DIRECTORY }}"
           path: ${{ env.DIRECTORY }}
           ref: ${{ vars.VEDA_FEATURES_API_GIT_REF || 'main'}}
 
@@ -251,7 +251,7 @@ jobs:
         if: ${{ env.GH_PAT_CHECK != '' }}
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+          repository: "team-odsi/${{ env.DIRECTORY }}"
           path: ${{ env.DIRECTORY }}
           ref: ${{ vars.VEDA_MONITORING_GIT_REF || 'main' }}
           token: ${{ secrets.GH_PAT }}
@@ -331,7 +331,7 @@ jobs:
         - name: Checkout s3-disaster-recovery submodule
           uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
           with:
-            repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+            repository: "team-odsi/${{ env.DIRECTORY }}"
             path: ${{ env.DIRECTORY }}
             ref: ${{ vars.S3_DISASTER_RECOVERY_GIT_REF || 'main'}}
 
@@ -414,7 +414,7 @@ jobs:
       - name: Checkout veda-routes "submodule"
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+          repository: "team-odsi/${{ env.DIRECTORY }}"
           path: ${{ env.DIRECTORY }}
           ref: ${{ vars.VEDA_ROUTES_GIT_REF || 'dev' }}
           token: ${{ secrets.GH_PAT }}
@@ -496,7 +496,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          repository: NASA-IMPACT/veda-config
+          repository: team-odsi/veda-config
           ref: add-playwright
           persist-credentials: false
 

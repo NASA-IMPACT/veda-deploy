@@ -8,12 +8,12 @@ DEPLOYMENT_FILE = "deployment-status.md"
 
 # component_id, DEPLOY_* env, VEDA_*_GIT_REF env, display name in MD, repo URL
 COMPONENTS = [
-    ("backend", "DEPLOY_BACKEND", "VEDA_BACKEND_GIT_REF", "BACKEND", "https://github.com/NASA-IMPACT/veda-backend"),
-    ("features_api", "DEPLOY_FEATURES_API", "VEDA_FEATURES_API_GIT_REF", "FEATURES_API", "https://github.com/NASA-IMPACT/veda-features-api-cdk"),
-    ("routes", "DEPLOY_ROUTES", "VEDA_ROUTES_GIT_REF", "ROUTES", "https://github.com/NASA-IMPACT/veda-routes"),
-    ("sm2a", "DEPLOY_SM2A", "VEDA_SM2A_DATA_AIRFLOW_GIT_REF", "SM2A", "https://github.com/NASA-IMPACT/veda-sm2a"),
-    ("monitoring", "DEPLOY_MONITORING", "VEDA_MONITORING_GIT_REF", "MONITORING", "https://github.com/NASA-IMPACT/veda-monitoring"),
-    ("s3_dr", "DEPLOY_S3_DISASTER_RECOVERY", "VEDA_S3_DISASTER_RECOVERY_GIT_REF", "S3_DR", "https://github.com/NASA-IMPACT/s3-disaster-recovery"),
+    ("backend", "DEPLOY_BACKEND", "VEDA_BACKEND_GIT_REF", "BACKEND", "https://github.com/team-odsi/veda-backend"),
+    ("features_api", "DEPLOY_FEATURES_API", "VEDA_FEATURES_API_GIT_REF", "FEATURES_API", "https://github.com/team-odsi/veda-features-api-cdk"),
+    ("routes", "DEPLOY_ROUTES", "VEDA_ROUTES_GIT_REF", "ROUTES", "https://github.com/team-odsi/veda-routes"),
+    ("sm2a", "DEPLOY_SM2A", "VEDA_SM2A_DATA_AIRFLOW_GIT_REF", "SM2A", "https://github.com/team-odsi/veda-sm2a"),
+    ("monitoring", "DEPLOY_MONITORING", "VEDA_MONITORING_GIT_REF", "MONITORING", "https://github.com/team-odsi/veda-monitoring"),
+    ("s3_dr", "DEPLOY_S3_DISASTER_RECOVERY", "VEDA_S3_DISASTER_RECOVERY_GIT_REF", "S3_DR", "https://github.com/team-odsi/s3-disaster-recovery"),
     ("titiler_multidim", "DEPLOY_TITILER_MULTIDIM", "TITILER_MULTIDIM_GIT_REF", "TITILER_MULTIDIM", "https://github.com/developmentseed/titiler-multidim"),
     ("titiler_cmr", "DEPLOY_TITILER_CMR", "TITILER_CMR_GIT_REF", "TITILER_CMR", "https://github.com/developmentseed/titiler-cmr"),
 ]
