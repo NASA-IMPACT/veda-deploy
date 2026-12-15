@@ -143,7 +143,7 @@ If a component or environment is not listed, it has not yet been deployed throug
 | MONITORING |  |  |
 | TITILER_MULTIDIM |  |  |
 | S3_DR |  |  |
-| TITILER_CMR | [v1.1.9](https://github.com/developmentseed/titiler-cmr/tree/v1.1.9) | 2026-12-10 20:24:23 |
+| TITILER_CMR | [v1.2.0](https://github.com/developmentseed/titiler-cmr/tree/v1.2.0) | 2026-12-15 06:55:57 |
 
 ## uah-dev
 | Component | Git Ref | Updated (UTC) |
