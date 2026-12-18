@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-import argparse, os, re
-from collections import defaultdict, OrderedDict
-from datetime import datetime, timezone
-
+import argparse
+import os
+import re
+from collections import defaultdict
+from datetime import UTC, datetime
+from pathlib import Path
 
 DEPLOYMENT_FILE = "deployment-status.md"
 
@@ -18,22 +20,22 @@ COMPONENTS = [
     ("titiler_cmr", "DEPLOY_TITILER_CMR", "TITILER_CMR_GIT_REF", "TITILER_CMR", "https://github.com/developmentseed/titiler-cmr"),
 ]
 
-ROW_RE = re.compile(r'^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|$')
-ENV_RE = re.compile(r'^##\s+(.+)\s*$')
+ROW_RE = re.compile(r"^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|$")
+ENV_RE = re.compile(r"^##\s+(.+)\s*$")
+
 
 def load_state(path: str) -> dict:
     """Parse existing markdown into { env: { DISPLAY_NAME: ref } }."""
     state = defaultdict(dict)
-    if not os.path.exists(path):
+    if not Path(path).exists():
         return state
 
     current_env = None
-    with open(path, "r", encoding="utf-8") as f:
+    with Path(path).open(encoding="utf-8") as f:
         for raw in f:
             line = raw.rstrip("\n")
 
-            m_env = ENV_RE.match(line)
-            if m_env:
+            if m_env := ENV_RE.match(line):
                 current_env = m_env.group(1).strip()
                 continue
 
@@ -56,45 +58,60 @@ def load_state(path: str) -> dict:
             state[current_env][c1] = (c2, c3)
     return state
 
+
 def make_ref_link(repo_url: str, ref: str) -> str:
-    if not ref:
-        return ""
-    return f"[{ref}]({repo_url}/tree/{ref})"
+    return f"[{ref}]({repo_url}/tree/{ref})" if ref else ""
+
 
 def write_state(path: str, state: dict):
     ordered_envs = sorted(state.keys())
-    with open(path, "w", encoding="utf-8") as f:
-        f.write("# Deployment Status\n\nIf a component or environment is not listed, it has not yet been deployed through veda-deploy.\n\n")
+    with Path(path).open("w", encoding="utf-8") as f:
+        f.write(
+            "# Deployment Status\n\nIf a component or environment is not listed, "
+            "it has not yet been deployed through veda-deploy.\n\n"
+        )
         for env in ordered_envs:
             f.write(f"## {env}\n")
             f.write("| Component | Git Ref | Updated (UTC) |\n")
             f.write("|-----------|---------|---------------|\n")
             for _, _, _, disp, repo_url in COMPONENTS:
-                entry = state[env].get(disp, ("",""))
+                entry = state[env].get(disp, ("", ""))
                 print(f"Processing {disp} for {env}: {entry}")
                 ref, upd = entry
                 ref_link = ref if ref.startswith("[") else make_ref_link(repo_url, ref)
                 f.write(f"| {disp} | {ref_link} | {upd} |\n")
             f.write("\n")
 
+
 def collect_updates_from_env() -> dict:
     """Return { DISPLAY_NAME: ref } for components that should be updated."""
     updates = {}
-    ts = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S')
+    ts = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
     for _, deploy_env, ref_env, display, _ in COMPONENTS:
         print(f"Checking {display} for environment variables: {deploy_env}, {ref_env}")
         deploy_flag = os.getenv(deploy_env, "")
         ref_val = os.getenv(ref_env, "")
         print(f"  {deploy_env} = {deploy_flag}, {ref_env} = {ref_val}")
-        if deploy_flag == "true" and ref_val.strip(): # this is weird but GHA won't let the flag be cast as a boolean
+        if (
+            deploy_flag == "true" and ref_val.strip()
+        ):  # this is weird but GHA won't let the flag be cast as a boolean
             updates[display] = (ref_val.strip(), ts)
     return updates
 
+
 def main():
     print("Updating deployment status...")
-    ap = argparse.ArgumentParser(description="Update deployment-status.md with current refs.")
-    ap.add_argument("--env", required=True, help="Target environment name (must match your GH environment)")
-    ap.add_argument("--file", default=DEPLOYMENT_FILE, help="Path to deployment status markdown")
+    ap = argparse.ArgumentParser(
+        description="Update deployment-status.md with current refs."
+    )
+    ap.add_argument(
+        "--env",
+        required=True,
+        help="Target environment name (must match your GH environment)",
+    )
+    ap.add_argument(
+        "--file", default=DEPLOYMENT_FILE, help="Path to deployment status markdown"
+    )
     args = ap.parse_args()
 
     state = load_state(args.file)
@@ -114,6 +131,7 @@ def main():
         state[args.env][display] = ref
 
     write_state(args.file, state)
+
 
 if __name__ == "__main__":
     print("Starting deployment status update script...")
