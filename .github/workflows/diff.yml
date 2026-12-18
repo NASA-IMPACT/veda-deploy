@@ -38,7 +38,7 @@ jobs:
       - name: Checkout veda-data-airflow submodule
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: "NASA-IMPACT/${{ env.DIRECTORY }}"
+          repository: "team-odsi/${{ env.DIRECTORY }}"
           path: ${{ env.DIRECTORY }}
           ref: ${{ vars.VEDA_SM2A_DATA_AIRFLOW_GIT_REF || 'main'}}
 
